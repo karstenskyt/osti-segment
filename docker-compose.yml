@@ -1,0 +1,15 @@
+# OSTI Segment Service - Base Infrastructure
+# Use with a platform-specific override:
+#   docker compose -f docker-compose.yml -f docker-compose.windows.yml up -d
+#   docker compose -f docker-compose.yml -f docker-compose.dgx.yml up -d
+
+volumes:
+  ollama_data:
+    # Reuse existing volume from soccer-analytics to avoid re-downloading models
+    external: true
+    name: karstenskyt__soccer-analytics_ollama_data
+  output_data:
+
+networks:
+  osti-segment:
+    driver: bridge

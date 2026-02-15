@@ -1,0 +1,15 @@
+.venv/
+.git/
+.gitignore
+.dockerignore
+.env
+.env.*
+tests/
+output/
+*.md
+*.pyc
+__pycache__/
+*.egg-info/
+.omc/
+.claude/
+.pytest_cache/
